@@ -37,7 +37,12 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    'nd_users',
+    'nd_tickets',
 ]
+
+AUTH_USER_MODEL = 'nd_users.NDUser'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
